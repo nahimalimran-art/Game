@@ -1,0 +1,6 @@
+{
+  "name": "Alpine Horizon — 3D Open-World Prototype",
+  "description": "Browser-playable 3D open-world Three.js prototype with Perlin terrain, chunk streaming, spline road banking, IK suspension rover, Poisson scatter, wind, water, volumetric clouds, and atmospheric scattering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
